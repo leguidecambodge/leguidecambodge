@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+# Outils internes de fabrication du site (pas des pages)
+Disallow: /scripts/
 
 # Sitemap
 Sitemap: https://www.leguidecambodge.com/sitemap.xml
